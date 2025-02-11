@@ -1,33 +1,3 @@
-DataPrep
-Kexin Liu kla298@sfu.ca
-
-Feb 7, 2025
-Instructor: Dr. Anders Miltner
-Course: CMPT 982 - Special Topics in Networks and Systems: Domain-Specific Languages
-
-Introduction/Description
-This project aims to implement data preparation tasks (include data cleaning and data visualization) in SQL-like domain-specific language
-
-Domain
-领域是面向无或者少量编程经验的数据分析师，商业分析师，或者科研人员，帮助他们用最简单的rule快速做数据转换和清理（这是domain吗还是introduction）。可以用来进行机器学习数据准备，科研数据预处理，商业数据分析。
-
-Motivation
-帮助无或者少量编程经验的人降低数据处理的门槛，使用human-readable语言进行常见的数据预处理操作，简化数据预处理流程。
-
-Anticipated Technologies and Approaches
-用AST解析DSL
-解释器
-pandas进行数据操作
-matplotlib, seaborn可视化
-
-Project Timeline
-week 1-2设计DSL语法，完成DSL parser
-week 3 设计interpreter
-week 4-5 完成数据预处理比如filter, groupby等功能
-week 6 完成数据可视化功能
-week 7 test and eval, provide a number of runnable benchmarks
-week 8 documentations wrap-up, presentation prepare
-
 # **DataPrep**
 **Kexin Liu**  
 Email: kla298@sfu.ca  
