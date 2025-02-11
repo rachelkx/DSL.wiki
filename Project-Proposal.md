@@ -8,13 +8,13 @@ Email: kla298@sfu.ca
 
 ---
 
-## **Introduction / Description**  
-This project aims to implement data preparation tasks, including **data cleaning** and **data visualization** using a **SQL-like domain-specific language (DSL)**.
+## **Introduction
+This project aims to simplify data preparation tasks, including **data cleaning** and **data visualization** using a **SQL-like domain-specific language (DSL)**.
 
 ---
 
 ## **Domain**  
-The target users of this DSL are **data analysts, business analysts, and researchers** who have little or no programming experience. This DSL will help them quickly perform **data transformations and cleaning** using simple and human-readable rules.  
+The target users of this DSL are **data analysts, business analysts, and researchers** who have limited programming knowledge. This DSL will help them quickly perform **data transformations and cleaning** tasks using simple and human-readable rules.  
 
 It can be used for:  
 - **Machine learning data preparation**  
@@ -29,9 +29,9 @@ Many users lack programming skills but need to perform **common data preprocessi
 ---
 
 ## **Anticipated Technologies and Approaches**  
-- **Abstract Syntax Tree (AST)** to parse the DSL  
+- **Lark** for parsing the DSL and generate an Abstract Syntax Tree (AST) 
 - **Interpreter** for executing DSL commands  
-- **Pandas** for data manipulation  
+- **Pandas, Numpy** for data manipulation  
 - **Matplotlib, Seaborn** for data visualization  
 
 ---
