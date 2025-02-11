@@ -8,7 +8,7 @@ Email: kla298@sfu.ca
 
 ---
 
-## **Introduction
+## **Introduction**
 This project aims to simplify data preparation tasks, including **data cleaning** and **data visualization** using a **SQL-like domain-specific language (DSL)**.
 
 ---
