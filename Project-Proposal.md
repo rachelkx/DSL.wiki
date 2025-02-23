@@ -44,7 +44,6 @@ Many users lack programming skills but need to perform **common data preprocessi
 | **Week 3** | Develop the interpreter |
 | **Week 4-5** | Implement core data preprocessing functions (e.g., `FILTER`, `GROUPBY`) |
 | **Week 6** | Implement data visualization features |
-| **Week 7** | Testing and evaluation, provide runnable benchmarks |
-| **Week 8** | Finalize documentation and prepare for presentation |
+| **Week 7** | Provide runnable benchmarks, finalize documentation and prepare for presentation |
 
 
